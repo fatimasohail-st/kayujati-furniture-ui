@@ -1,0 +1,204 @@
+:root {
+    --bg-color: #ffffff;
+    --hero-bg: #b5ad9e; /* Muted olive/grey tone from image */
+    --text-dark: #1a1a1a;
+    --text-light: #ffffff;
+    --accent-font: 'Playfair Display', serif;
+    --main-font: 'Inter', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--main-font);
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: white;
+}
+
+.logo {
+    font-family: var(--accent-font);
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-icons span {
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    margin: 0 20px;
+    height: 80vh;
+    background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1200&q=80'); /* Yahan apni chair wali image lagayein */
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    position: relative;
+    color: var(--text-light);
+}
+
+.menu-icon {
+  display: flex;
+  flex-direction: column;
+  gap: 6px; /* Dono lines ke darmiyan fasla */
+  cursor: pointer;
+  padding: 10px;
+  width: max-content;
+}
+
+.line {
+  display: block;
+  height: 2px; /* Line ki motai */
+  background-color: #333; /* Line ka rang */
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Uper wali line lambi hai */
+.line:nth-child(1) {
+  width: 28px;
+}
+
+/* Neeche wali line thodi choti hai (Design ke mutabiq) */
+.line:nth-child(2) {
+  width: 18px;
+}
+
+/* Hover effect: Jab mouse uper aaye to lines barabar ho jayein */
+.menu-icon:hover .line {
+  width: 28px;
+  background-color: #b89664; /* Golden touch agar aap chahein */
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.tagline {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.hero h1 {
+    font-family: var(--accent-font);
+    font-size: 5rem;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.sub-text {
+    font-size: 1rem;
+    margin-bottom: 30px;
+    max-width: 250px;
+}
+
+.cta-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 20px;
+}
+.cta-buttons .btn {
+    display: inline-block;
+    padding: 12px 0;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    margin-right: 10px;
+    border: 1px solid white;
+    transition: 0.3s ease;
+    width: 200px;
+    background: transparent;
+    color: white;
+    text-align: center;
+}
+.cta-buttons .btn:first-child:hover
+{
+    background: white;
+    color: black;
+}
+.cta-buttons .btn:last-child:hover
+{
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.btn-primary { background: white; color: black; }
+.btn-outline { color: white; }
+
+.video-preview {
+    position: absolute;
+    bottom: 40px;
+    right: 40px;
+    width: 150px;
+    height: 100px;
+    background: url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=300&q=80');
+    background-size: cover;
+    border-radius: 12px;
+    border: 2px solid rgba(255,255,255,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Stats Section */
+.stats-container {
+    padding: 80px 8%;
+}
+
+.about-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 100px;
+    gap: 50px;
+    text-align: left;
+}
+
+.about-title h2 {
+    font-size: 2.5rem;
+    margin-top: 10px;
+}
+
+.about-desc {
+    max-width: 550px;
+    color: #666;
+    font-size: 0.97rem;
+    text-align: left;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.stat-item h3 {
+    font-size: 3.5rem;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.stat-item p {
+    color: #888;
+    font-size: 0.85rem;
+    max-width: 200px;
+}
